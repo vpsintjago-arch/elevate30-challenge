@@ -38,3 +38,18 @@ FOTO'S VERVANGEN
 ----------------
 Zet een nieuwe foto in de map img met precies dezelfde naam (bijv. joyce.webp)
 en upload hem opnieuw. Liefst vierkant, ongeveer 900 x 900 pixels.
+
+
+JAARREFLECTIE 2026 / 2027 (map reflectie)
+-----------------------------------------
+Een vragenlijst voor bestaande klanten, met een persoonlijke uitslag.
+- Link Nederlands:  jouwdomein/reflectie/?lang=nl
+- Link Engels:      jouwdomein/reflectie/?lang=en
+- Teksten, vragen en advies aanpassen: reflectie/vragen.js
+  Elke tekst staat daar als ["Nederlands", "English"].
+  Let op: laat het aantal en de volgorde van de antwoorden gelijk,
+  want daarop zijn de scores en de adviezen gebaseerd.
+- De hele map reflectie werkt los van de rest en kan ook op een andere website staan.
+- De samenvatting wordt via Zapier gemaild naar info@elevate30coaching.com.
+  De ontvanger wijzig je in Zapier, in de workflow "Elevate30 Jaarreflectie 2026".
+- De pagina staat op "noindex": niet te vinden via Google, wel te openen met de link.
